@@ -1,0 +1,93 @@
+﻿@{
+    ViewData["Title"] = "Companies";
+}
+
+@model IEnumerable<WDP2022A2Win.Models.Company>
+
+<div class="companies-bg">
+    <div class="companies-page text-center">
+        <header>Top AI Companies</header>
+    </div>
+</div>
+
+<div>
+    @{
+        var i = 1;
+    }
+    @foreach (var item in Model)
+    {
+        i++;
+        if (i % 2 == 0)
+        {
+
+            <div class="Comp-rows row g-0" id="@Html.DisplayFor(modelItem => item.ImageFilename)">
+                <div class="Comp-pics col-xl-6 col-lg-6 col-md-6 col-sm-12 col-12">
+                    @{
+                        var image = @Html.DisplayFor(modelItem => item.ImageFilename);
+                    }
+                    @{
+                        string tag = ".jpg";
+                    }
+                    <img src="/images/@image@tag" />
+                </div>
+                <div class="Comp-info orange col-xl-6 col-lg-6 col-md-6 col-sm-12 col-12">
+                    <header>@Html.DisplayFor(modelItem => item.CompanyName)</header>
+                    <p>
+                        @Html.DisplayFor(modelItem => item.Summary)
+
+                    </p>
+                    @{
+                        if (User.Identity.IsAuthenticated)
+                        {
+                            <a asp-controller="Companies" asp-action="IncreaseLike" asp-route-id="@item.Id" asp-route-act="Companies" asp-route-ctrl="Home" class="btn btn-success">Like(@Html.DisplayFor(modelItem => item.Like))</a>
+                        }
+                    }
+                    @{
+                        if (User.IsInRole("admin"))
+                        {
+                            <a asp-controller="Companies" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary">Edit</a>
+                            <a asp-controller="Companies" asp-action="Delete" asp-route-id="@item.Id"  class="btn btn-danger">Delete</a>
+                        }
+                    }
+                </div>
+            </div>
+
+        }
+        else if (i % 2 == 1)
+        {
+
+            <div class="Comp-rows row g-0" id="@Html.DisplayFor(modelItem => item.ImageFilename)">
+                <div class="Comp-info blue col-xl-6 col-lg-6 col-md-6 col-sm-12 col-12">
+                    <header>@Html.DisplayFor(modelItem => item.CompanyName)</header>
+                    <p>
+                        @Html.DisplayFor(modelItem => item.Summary)
+                    </p>
+                    @{
+                        if (User.Identity.IsAuthenticated)
+                        {
+                            <a asp-controller="Companies" asp-action="IncreaseLike" asp-route-id="@item.Id" asp-route-act="Companies" asp-route-ctrl="Home" class="btn btn-success">Like(@Html.DisplayFor(modelItem => item.Like))</a>
+                        }
+                    }
+                    @{
+                        if (User.IsInRole("admin"))
+                        {
+                            <a asp-controller="Companies" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary">Edit</a>
+                            <a asp-controller="Companies" asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Delete</a>
+                        }
+                    }
+                </div>
+                <div class="Comp-pics col-xl-6 col-lg-6 col-md-6 col-sm-12 col-12">
+                    @{
+                        var image = @Html.DisplayFor(modelItem => item.ImageFilename);
+                    }
+                    @{
+                        string tag = ".jpg";
+                    }
+                    <img src="/images/@image@tag" />
+                </div>
+            </div>
+
+        }
+    }
+</div>
+

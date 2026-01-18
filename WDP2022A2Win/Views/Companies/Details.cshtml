@@ -1,0 +1,47 @@
+﻿@model WDP2022A2Win.Models.Company
+
+@{
+    ViewData["Title"] = "Details";
+}
+<div class="bg">
+    <header>Company details</header>
+    <div class="form">
+        <dl class="">
+            <dt class="details-title">
+                @Html.DisplayNameFor(model => model.CompanyName)
+            </dt>
+            <dd class="details-info">
+                @Html.DisplayFor(model => model.CompanyName)
+            </dd>
+            <dt class="details-title">
+                @Html.DisplayNameFor(model => model.Summary)
+            </dt>
+            <dd class="details-info">
+                @Html.DisplayFor(model => model.Summary)
+            </dd>
+            <dt class="details-title">
+                @Html.DisplayNameFor(model => model.ImageFilename)
+            </dt>
+            <dd class="details-info">
+                @Html.DisplayFor(model => model.ImageFilename)
+            </dd>
+            <dt class="details-title">
+                @Html.DisplayNameFor(model => model.AnchorLink)
+            </dt>
+            <dd class="details-info">
+                @Html.DisplayFor(model => model.AnchorLink)
+            </dd>
+            <dt class="details-title">
+                @Html.DisplayNameFor(model => model.Like)
+            </dt>
+            <dd class="details-info">
+                @Html.DisplayFor(model => model.Like)
+            </dd>
+        </dl>
+
+        <div>
+            <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-success">Edit</a> 
+                <a asp-action="Index" class="btn btn-light">Back to List</a>
+        </div>
+    </div>
+</div>

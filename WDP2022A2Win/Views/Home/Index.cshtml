@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model IEnumerable<WDP2022A2Win.Models.Company>
+
+<div class="home-bg">
+    <div class="home-page text-center">
+        <header>Artificial Intelligence</header>
+        <p>
+            Artificial Intelligence (AI) is itelligence demonstrated
+            by machines, <br />as opposed to the natural intelligence displayed
+            by animals <br />including humans. AI research has been defined
+            as the field of <br />study of intelligent agents, which refers
+            to any system that <br />perceives its environment and takes
+            actions that maximize its <br />chance of achieving its goals
+            (Wikipedia)
+        </p>
+    </div>
+</div>
+
+<div class="home-page-companies text-center">
+    <div>
+        <header>Top AI Companies</header>
+    </div>
+
+    <div class="row margin-auto">
+        
+        @foreach (var item in Model)
+        {
+        <div class="col-xl-2 col-lg-2 col-md-3 col-sm-4 col-xs-6">
+            <a href="@Html.DisplayFor(modelItem => item.AnchorLink)">
+                <figure class="home-figure">
+                        @{var image = @Html.DisplayFor(modelItem => item.ImageFilename);}
+                        @{string tag = ".jpg";}
+                        <img src="/images/@image@tag" />
+                    <figcaption>
+                        <p>@Html.DisplayFor(modelItem => item.CompanyName)</p>
+                    </figcaption>
+                </figure>
+            </a>
+        </div>
+        }
+    </div>
+</div>

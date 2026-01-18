@@ -1,0 +1,394 @@
+﻿/*#region Layout Page */
+/*.bottom-margin {
+    margin-bottom: 50em;
+}
+
+.margin-auto {
+    margin: auto;
+}*/
+/*#endregion */
+
+/*#region Home Page*/
+/*.home-bg {
+    background-image: url('/images/ai.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50% 50%;
+    min-width: 100%;
+    min-height: 100vh;
+    z-index: -1;
+}*/
+
+.home-page > header {
+    font-family: 'Anton', sans-serif;
+    background-image: linear-gradient(to right, brown, brown, yellow, white, yellow, brown, brown);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #A52A2A;
+    padding: 12% 5% 0% 5%;
+    text-align: center;
+    font-size: 8em;
+}
+
+.home-page > p {
+    text-align: center;
+    font-size: 1.5em;
+    color: #f8f6b0;
+}
+
+.home-page-companies {
+    background-image: url('/images/bg.jpg');
+    background-position: 50% 75%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin-bottom: 0;
+    padding-bottom: 3em;
+}
+
+.home-page-companies > div > header {
+    font-family: 'Anton', sans-serif;
+    color: #f8f6b0;
+    text-align: center;
+    position: center;
+    font-size: 5em;
+    padding: 10% 10% 10% 10%;
+    /*padding-top: 15%;*/
+    text-shadow: 4px 4px 2px navy, 4px 4px 8px white;
+}
+
+.home-figure {
+    text-shadow: 2px 2px 0px white, 2px 2px 3px navy;
+    background: linear-gradient(to right, gray, white, gray);
+    color: navy;
+    font-family: Arial, sans-serif;
+    font-size: 1.5em;
+    position: relative;
+    margin-bottom: 1.1em;
+    margin-left: .1em;
+}
+
+.home-figure > img {
+    max-width: 100%;
+    transition: 2s ease;
+    opacity: 0;
+}
+.home-figure:hover > img {
+    opacity: 1;
+    
+}
+
+
+.home-figure > figcaption {
+    
+    width: 100%;
+    text-align: center;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    position: absolute;
+    visibility: visible;
+    padding-top: 15%;
+    
+}
+
+/*#endregion */
+
+/*#region Companies Page*/
+
+/*.companies-bg {
+    background-image: url('/images/ai.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50% 50%;
+    min-width: 100%;
+    min-height: 100vh;
+    z-index: -1;
+}*/
+
+.companies-page > header {
+    font-family: 'Anton', sans-serif;
+    background-image: linear-gradient(to right, brown, brown, yellow, white, yellow, brown, brown);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #A52A2A;
+    padding: 12% 5% 0% 5%;
+    text-align: center;
+    font-size: 8em;
+}
+
+.Comp-rows > div {
+    height: 50vh;
+}
+
+.Comp-pics > img {
+    width: 100%;
+    --bs-gtter-x: 0;
+    min-height:100%
+}
+
+
+
+.Comp-info > header {
+    text-shadow: 2px 2px 0px white, 2px 2px 4px navy;
+    font-family: "Oxygen", sans-serif;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 2em;
+}
+
+.Comp-info > p {
+    color: black;
+    font-size: 1em;
+}
+
+.orange {
+    background: linear-gradient(to bottom, #ff9933, #ffe6cc, white, white);
+}
+
+.blue {
+    background: linear-gradient(to bottom, #3333ff, #ccccff, white, white);
+}
+
+
+/*#endregion */
+
+/*#region Company Pages*/
+.bg {
+    background-image: url('/images/bg2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50% 50%;
+    min-width: 100%;
+    min-height: 100vh;
+    z-index: -1;
+}
+
+.bg > header {
+    font-family: 'Anton', sans-serif;
+    color: #f8f6b0;
+    text-align: center;
+    position: center;
+    font-size: 4em;
+    padding: 5% 5% 5% 5%;
+}
+
+.form {
+    margin-left: 10em;
+    margin-right: 10em;
+    color: #f8f6b0;
+    border-top: 2px solid #f8f6b0;
+    border-bottom: 2px solid #f8f6b0;
+}
+/*#endregion */
+
+/*#region Admin Page*/
+
+.admin-companies-bg {
+    background-image: url('/images/bg2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50% 50%;
+    min-width: 100%;
+    min-height: 100vh;
+    z-index: -1;
+}
+
+.admin-companies-page > header {
+    font-family: 'Anton', sans-serif;
+    color: #f8f6b0;
+    text-align: center;
+    position: center;
+    font-size: 6em;
+    padding: 5% 5% 5% 5%;
+}
+
+.admin-companies-page > p {
+    margin-left: 10em;
+    margin-right: 10em;
+    padding: 1% 0% 0% 0%;
+    border-top: 2px solid #f8f6b0;
+}
+
+.admin-table {
+    margin-left: 10em;
+    margin-right: 10em;
+}
+
+
+
+.add-new-company-btn {
+    
+    border-top: 2px solid #f8f6b0;
+}
+
+table {
+    
+    
+}
+
+thead {
+    background-color: #000080;
+    color: yellow;
+}
+
+tbody {
+    border-top: 2px solid #000080;
+    border-bottom: 2px solid #f8f6b0;
+    background-color: white;
+}
+
+th {
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    text-align:center;
+}
+
+td {
+    color: #000080;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+}
+
+tr {
+    border-bottom: 1px solid #000080;
+}
+
+/*#endregion */
+
+/*#region Create Page*/
+
+
+
+.create-div {
+    padding: 2% 0% 2% 0%;
+}
+
+
+
+
+/*#endregion */
+
+/*#region Edit Page*/
+
+
+
+.edit-div {
+    padding: 1% 0% 1% 0%;
+}
+
+
+
+
+/*#endregion */
+
+/*#region Details Page*/
+
+
+
+.details-div {
+    padding: 1% 0% 1% 0%;
+}
+.details-title {
+    font-family: 'Anton', sans-serif;
+    color: #f8f6b0;
+    position: center;
+    font-size: 1.5em;
+}
+ .details-info {
+     color: #FFFFEA;
+ }
+
+
+/*#endregion */
+
+/*#region Details Page*/
+
+
+
+.delete-form > h3 {
+    font-size: 3em;
+    text-shadow: 1px 1px 1px #f8f6b0;
+}
+
+.delete-div {
+    padding: 1% 0% 1% 0%;
+}
+
+.delete-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 1.5em;
+}
+
+.delete-info {
+    color: #FFFFEA;
+}
+
+
+/*#endregion */
+
+/*#region Media Queryse*/
+
+@media (max-width: 1200px){
+    .home-bg {min-height: 60vh;}
+    .home-page > header {font-size: 5em;}
+    .home-page > p {font-size: 1.6em;}
+    .home-page-companies > div > header {font-size: 3em;}
+
+    .Comp-rows{height:auto;}
+    .Comp-info > p {font-size: .85em}
+}
+
+
+@media (max-width: 992px) {
+    .home-bg {min-height: 60vh;}
+    .home-page > header {font-size: 5em;}
+    .home-page > p {font-size: 1.6em;}
+    .home-page-companies > div > header {font-size: 3em;}
+
+    .bg > header {font-size: 4em; padding: 5% 5% 5% 5%;}
+    .form {margin-left: 5em; margin-right: 5em;}
+
+    .Comp-info > p {font-size: .65em}
+}
+
+
+@media (max-width: 768px) {
+    .home-bg {min-height: 65vh;}
+    .home-page > header {font-size: 5em;}
+    .home-page > p {font-size: 1.5em;}
+    .home-page-companies > div > header {font-size: 3em;}
+
+    .bg > header {font-size: 4em; padding: 5% 5% 5% 5%;}
+    .form {margin-left: 5em; margin-right: 5em;}
+
+    .Comp-info > p {font-size: 1.1em}
+}
+
+
+@media (max-width: 576px) {
+    .home-bg {min-height: 50vh;}
+    .home-page > header {font-size: 4em;}
+    .home-page > p {font-size: 1em;}
+    .home-page-companies > div > header {font-size: 2em;}
+
+    .bg > header {font-size: 4em; padding: 5% 5% 5% 5%;}
+    .form {margin-left: 5em; margin-right: 5em;}
+
+    .Comp-info > p {font-size: 1em}
+}
+
+/*#endregion */
+
+
+/*#region Companies Page*/
+/*#endregion */
